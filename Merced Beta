@@ -2,7 +2,7 @@ local Players = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer
 
 -- Ваша правильная ссылка на файл вайтлиста:
-local whitelistUrl = "https://githubusercontent.com"
+local whitelistUrl = "https://raw.githubusercontent.com/vorslavon13-art/Merced/refs/heads/main/Merced"
 
 local success, whitelist = pcall(function()
     return loadstring(game:HttpGet(whitelistUrl))()
